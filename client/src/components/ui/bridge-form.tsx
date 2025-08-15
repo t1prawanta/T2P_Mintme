@@ -120,7 +120,7 @@ export function BridgeForm({ walletConnected, currentAccount }: BridgeFormProps)
 
   return (
     <Form {...form}>
-      <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+      <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6 bg-[#2c857c1f]">
         {/* From Network */}
         <NetworkSelector
           selected={fromNetwork}
