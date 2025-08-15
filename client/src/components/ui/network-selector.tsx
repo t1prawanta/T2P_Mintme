@@ -65,7 +65,7 @@ export function NetworkSelector({ selected, onSelect, excludeNetwork, label }: N
                 {network.icon}
               </div>
               <p className="text-sm font-medium">{network.name}</p>
-              <p className="text-xs text-muted-foreground">{network.displayName}</p>
+              <p className="text-xs text-muted-foreground font-extrabold bg-[#3f15a84d]">{network.displayName}</p>
             </div>
           </Card>
         ))}
