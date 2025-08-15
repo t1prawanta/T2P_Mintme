@@ -81,7 +81,7 @@ export default function BridgePage() {
       {/* BusFront Interface */}
       <section id="bridge" className="py-12 px-4 text-[14px] font-thin">
         <div className="max-w-2xl mx-auto">
-          <Card className="glassmorphism p-8">
+          <Card className="rounded-lg border text-card-foreground shadow-sm glassmorphism p-8 font-extrabold bg-[#9778b00d]">
             <div className="flex items-center justify-between mb-6">
               <h3 className="text-2xl font-bold">BusFront Tokens</h3>
               <div className="flex items-center space-x-2 text-sm text-muted-foreground">
