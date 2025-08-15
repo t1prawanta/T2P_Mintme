@@ -53,7 +53,6 @@ export default function BridgePage() {
           </div>
         </div>
       </nav>
-
       {/* Hero Section */}
       <section className="pt-24 pb-12 px-4">
         <div className="max-w-4xl mx-auto text-center">
@@ -79,9 +78,8 @@ export default function BridgePage() {
           </div>
         </div>
       </section>
-
       {/* BusFront Interface */}
-      <section id="bridge" className="py-12 px-4">
+      <section id="bridge" className="py-12 px-4 text-[14px] font-thin">
         <div className="max-w-2xl mx-auto">
           <Card className="glassmorphism p-8">
             <div className="flex items-center justify-between mb-6">
@@ -99,7 +97,6 @@ export default function BridgePage() {
           </Card>
         </div>
       </section>
-
       {/* Airdrop Section */}
       <section id="airdrop" className="py-16 px-4 bg-gradient-to-r from-purple-900/20 to-blue-900/20">
         <AirdropSection 
@@ -107,12 +104,10 @@ export default function BridgePage() {
           currentAccount={currentAccount} 
         />
       </section>
-
       {/* Trading Analytics */}
       <section id="analytics" className="py-16 px-4">
         <TradingAnalytics />
       </section>
-
       {/* Security Footer */}
       <footer className="bg-card py-12 px-4 mt-16">
         <div className="max-w-6xl mx-auto">
