@@ -1,0 +1,37 @@
+<!-- swap.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T2PRAWANTA Swap</title>
+  <link rel="stylesheet" href="swap.css" />
+</head>
+<body>
+  <div class="swap-container">
+    <h1>🔁 Swap T2PRAWANTA</h1>
+
+    <div class="swap-box">
+      <label>From:</label>
+      <select id="fromToken">
+        <option value="T2P">T2P</option>
+        <option value="wT2P">wT2P</option>
+      </select>
+      <input type="text" id="fromAmount" placeholder="Amount" />
+
+      <label>To:</label>
+      <select id="toToken">
+        <option value="wT2P">wT2P</option>
+        <option value="T2P">T2P</option>
+      </select>
+      <input type="text" id="toAmount" placeholder="Estimated Amount" disabled />
+
+      <button onclick="swapTokens()">Swap</button>
+      <p id="status"></p>
+    </div>
+  </div>
+
+  <script src="https://cdn.ethers.io/lib/ethers-5.2.umd.min.js"></script>
+  <script src="swap.js"></script>
+</body>
+</html>
