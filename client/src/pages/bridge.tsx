@@ -30,7 +30,7 @@ export default function BridgePage() {
               </div>
             </div>
             
-            <div className="hidden md:flex items-center space-x-6">
+            <div className="hidden md:flex items-center space-x-6 bg-[#2c6e644f] text-[#8a1919]">
               <a href="#bridge" className="text-muted-foreground hover:text-foreground transition-colors">BusFront</a>
               <a href="#airdrop" className="text-muted-foreground hover:text-foreground transition-colors">Airdrop</a>
               <a href="#analytics" className="text-muted-foreground hover:text-foreground transition-colors">Analytics</a>
