@@ -79,9 +79,7 @@ export function WalletConnector({ onConnect, onDisconnect }: WalletConnectorProp
     <Button
       onClick={handleConnect}
       disabled={isConnecting}
-      className={`px-6 py-2 font-medium transition-all duration-200 transform hover:scale-105 ${
-        account ? "bg-green-600 hover:bg-green-700" : "bg-primary hover:bg-primary/90"
-      }`}
+      className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-10 px-6 py-2 font-medium transition-all duration-200 transform hover:scale-105 hover:bg-primary/90 bg-[#8259bad4] text-[#ffb0b0]"
     >
       {isConnecting
         ? "Connecting..."
