@@ -98,7 +98,7 @@ export default function BridgePage() {
         </div>
       </section>
       {/* Airdrop Section */}
-      <section id="airdrop" className="py-16 px-4 bg-gradient-to-r from-purple-900/20 to-blue-900/20">
+      <section id="airdrop" className="py-16 px-4 from-purple-900/20 to-blue-900/20 bg-[#ffffff00]">
         <AirdropSection 
           walletConnected={walletConnected} 
           currentAccount={currentAccount} 
